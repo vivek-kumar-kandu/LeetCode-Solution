@@ -385,5 +385,10 @@
       "Hash Table",
       "Simulation"
     ]
+  },
+  "longest-subsequence-with-prime-differences-i": {
+    "title": "Longest Subsequence With Prime Differences I",
+    "difficulty": "Easy",
+    "topics": []
   }
 }

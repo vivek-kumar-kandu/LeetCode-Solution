@@ -38,10 +38,10 @@
 | Metric | Details |
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
-| **🟢 Easy Solved** | **21** |
+| **🟢 Easy Solved** | **22** |
 | **🟡 Medium Solved** | **24** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **45** |
+| **📈 Total Solved** | **46** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -95,6 +95,7 @@
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [4092-binary-digit-score.cpp](./4092-binary-digit-score/4092-binary-digit-score.cpp) | `C++` | `Algorithms` |
 | 4093 | [Maximize Sum After At Most K Digit Rearrangements](https://leetcode.com/problems/maximize-sum-after-at-most-k-digit-rearrangements) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [4093-maximize-sum-after-at-most-k-digit-rearrangements.cpp](./4093-maximize-sum-after-at-most-k-digit-rearrangements/4093-maximize-sum-after-at-most-k-digit-rearrangements.cpp) | `C++` | `Algorithms` |
 | 4094 | [Count Frequency Staircase Subarrays I](https://leetcode.com/problems/count-frequency-staircase-subarrays-i) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [4094-count-frequency-staircase-subarrays-i.cpp](./4094-count-frequency-staircase-subarrays-i/4094-count-frequency-staircase-subarrays-i.cpp) | `C++` | `Algorithms` |
+| 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [4139-longest-subsequence-with-prime-differences-i.cpp](./4139-longest-subsequence-with-prime-differences-i/4139-longest-subsequence-with-prime-differences-i.cpp) | `C++` | `Algorithms` |
 
 ---
 
@@ -106,6 +107,7 @@
 - [4092 - Binary Digit Score](./4092-binary-digit-score)
 - [4093 - Maximize Sum After At Most K Digit Rearrangements](./4093-maximize-sum-after-at-most-k-digit-rearrangements)
 - [4094 - Count Frequency Staircase Subarrays I](./4094-count-frequency-staircase-subarrays-i)
+- [4139 - Longest Subsequence With Prime Differences I](./4139-longest-subsequence-with-prime-differences-i)
 
 ### 🔹 Array
 - [0001 - Two Sum](./0001-two-sum)
