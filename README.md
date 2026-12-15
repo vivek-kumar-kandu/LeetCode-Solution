@@ -39,9 +39,9 @@
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **22** |
-| **🟡 Medium Solved** | **24** |
+| **🟡 Medium Solved** | **25** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **46** |
+| **📈 Total Solved** | **47** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -65,6 +65,7 @@
 | 0073 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0073-set-matrix-zeroes.cpp](./0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp) | `C++` | `Array`, `Hash Table`, `Matrix` |
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0075-sort-colors.cpp](./0075-sort-colors/0075-sort-colors.cpp) | `C++` | `Array`, `Bubble Sort`, `Quicksort`, `Sorting`, `Two Pointers` |
 | 0142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0142-linked-list-cycle-ii.cpp](./0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.cpp) | `C++` | `Floyd's Cycle Finding Algorithm`, `Hash Table`, `Linked List`, `Two Pointers` |
+| 0152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | `C++` | `Array`, `Dynamic Programming` |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0169-majority-element.cpp](./0169-majority-element/0169-majority-element.cpp) | `C++` | `Array`, `Boyer–Moore Majority Vote Algorithm`, `Counting`, `Divide and Conquer`, `Hash Table`, `Sorting` |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/description/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0189-rotate-array.cpp](./0189-rotate-array/0189-rotate-array.cpp) | `C++` | `Array`, `Math`, `Two Pointers` |
 | 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0229-majority-element-ii.cpp](./0229-majority-element-ii/0229-majority-element-ii.cpp) | `C++` | `Array`, `Boyer–Moore Majority Vote Algorithm`, `Counting`, `Hash Table`, `Sorting` |
@@ -118,6 +119,7 @@
 - [0054 - Spiral Matrix](./0054-spiral-matrix)
 - [0073 - Set Matrix Zeroes](./0073-set-matrix-zeroes)
 - [0075 - Sort Colors](./0075-sort-colors)
+- [0152 - Maximum Product Subarray](./0152-maximum-product-subarray)
 - [0169 - Majority Element](./0169-majority-element)
 - [0189 - Rotate Array](./0189-rotate-array)
 - [0229 - Majority Element II](./0229-majority-element-ii)
@@ -178,6 +180,7 @@
 
 ### 🔹 Dynamic Programming
 - [0053 - Maximum Subarray](./0053-maximum-subarray)
+- [0152 - Maximum Product Subarray](./0152-maximum-product-subarray)
 
 ### 🔹 Enumeration
 - [3483 - Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers)

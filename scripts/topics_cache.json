@@ -390,5 +390,13 @@
     "title": "Longest Subsequence With Prime Differences I",
     "difficulty": "Easy",
     "topics": []
+  },
+  "maximum-product-subarray": {
+    "title": "Maximum Product Subarray",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Dynamic Programming"
+    ]
   }
 }
