@@ -39,9 +39,9 @@
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **22** |
-| **🟡 Medium Solved** | **25** |
+| **🟡 Medium Solved** | **26** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **47** |
+| **📈 Total Solved** | **48** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -64,8 +64,9 @@
 | 0069 | [Sqrt(x)](https://leetcode.com/problems/sqrtx) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0069-sqrtx.cpp](./0069-sqrtx/0069-sqrtx.cpp) | `C++` | `Binary Search`, `Math`, `Newton's Method` |
 | 0073 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0073-set-matrix-zeroes.cpp](./0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp) | `C++` | `Array`, `Hash Table`, `Matrix` |
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0075-sort-colors.cpp](./0075-sort-colors/0075-sort-colors.cpp) | `C++` | `Array`, `Bubble Sort`, `Quicksort`, `Sorting`, `Two Pointers` |
+| 0128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0128-longest-consecutive-sequence](./0128-longest-consecutive-sequence) | `C++` | `Array`, `Hash Table`, `Union-Find` |
 | 0142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0142-linked-list-cycle-ii.cpp](./0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.cpp) | `C++` | `Floyd's Cycle Finding Algorithm`, `Hash Table`, `Linked List`, `Two Pointers` |
-| 0152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0152-maximum-product-subarray](./0152-maximum-product-subarray) | `C++` | `Array`, `Dynamic Programming` |
+| 0152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0152-maximum-product-subarray.cpp](./0152-maximum-product-subarray/0152-maximum-product-subarray.cpp) | `C++` | `Array`, `Dynamic Programming` |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0169-majority-element.cpp](./0169-majority-element/0169-majority-element.cpp) | `C++` | `Array`, `Boyer–Moore Majority Vote Algorithm`, `Counting`, `Divide and Conquer`, `Hash Table`, `Sorting` |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/description/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0189-rotate-array.cpp](./0189-rotate-array/0189-rotate-array.cpp) | `C++` | `Array`, `Math`, `Two Pointers` |
 | 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0229-majority-element-ii.cpp](./0229-majority-element-ii/0229-majority-element-ii.cpp) | `C++` | `Array`, `Boyer–Moore Majority Vote Algorithm`, `Counting`, `Hash Table`, `Sorting` |
@@ -119,6 +120,7 @@
 - [0054 - Spiral Matrix](./0054-spiral-matrix)
 - [0073 - Set Matrix Zeroes](./0073-set-matrix-zeroes)
 - [0075 - Sort Colors](./0075-sort-colors)
+- [0128 - Longest Consecutive Sequence](./0128-longest-consecutive-sequence)
 - [0152 - Maximum Product Subarray](./0152-maximum-product-subarray)
 - [0169 - Majority Element](./0169-majority-element)
 - [0189 - Rotate Array](./0189-rotate-array)
@@ -200,6 +202,7 @@
 - [0001 - Two Sum](./0001-two-sum)
 - [0003 - Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters)
 - [0073 - Set Matrix Zeroes](./0073-set-matrix-zeroes)
+- [0128 - Longest Consecutive Sequence](./0128-longest-consecutive-sequence)
 - [0142 - Linked List Cycle II](./0142-linked-list-cycle-ii)
 - [0169 - Majority Element](./0169-majority-element)
 - [0229 - Majority Element II](./0229-majority-element-ii)
@@ -296,6 +299,9 @@
 - [0344 - Reverse String](./0344-reverse-string)
 - [0349 - Intersection of Two Arrays](./0349-intersection-of-two-arrays)
 - [2149 - Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign)
+
+### 🔹 Union-Find
+- [0128 - Longest Consecutive Sequence](./0128-longest-consecutive-sequence)
 <!---LeetCode Topics End-->
 
 ---

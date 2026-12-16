@@ -398,5 +398,14 @@
       "Array",
       "Dynamic Programming"
     ]
+  },
+  "longest-consecutive-sequence": {
+    "title": "Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "Union-Find"
+    ]
   }
 }
