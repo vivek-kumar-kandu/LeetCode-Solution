@@ -416,5 +416,13 @@
       "Hash Table",
       "Prefix Sum"
     ]
+  },
+  "search-in-rotated-sorted-array": {
+    "title": "Search in Rotated Sorted Array",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Binary Search"
+    ]
   }
 }
