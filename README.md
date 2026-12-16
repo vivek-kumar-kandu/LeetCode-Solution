@@ -39,9 +39,9 @@
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **22** |
-| **🟡 Medium Solved** | **26** |
+| **🟡 Medium Solved** | **27** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **48** |
+| **📈 Total Solved** | **49** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -64,7 +64,7 @@
 | 0069 | [Sqrt(x)](https://leetcode.com/problems/sqrtx) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0069-sqrtx.cpp](./0069-sqrtx/0069-sqrtx.cpp) | `C++` | `Binary Search`, `Math`, `Newton's Method` |
 | 0073 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0073-set-matrix-zeroes.cpp](./0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp) | `C++` | `Array`, `Hash Table`, `Matrix` |
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0075-sort-colors.cpp](./0075-sort-colors/0075-sort-colors.cpp) | `C++` | `Array`, `Bubble Sort`, `Quicksort`, `Sorting`, `Two Pointers` |
-| 0128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0128-longest-consecutive-sequence](./0128-longest-consecutive-sequence) | `C++` | `Array`, `Hash Table`, `Union-Find` |
+| 0128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0128-longest-consecutive-sequence.cpp](./0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.cpp) | `C++` | `Array`, `Hash Table`, `Union-Find` |
 | 0142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0142-linked-list-cycle-ii.cpp](./0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.cpp) | `C++` | `Floyd's Cycle Finding Algorithm`, `Hash Table`, `Linked List`, `Two Pointers` |
 | 0152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0152-maximum-product-subarray.cpp](./0152-maximum-product-subarray/0152-maximum-product-subarray.cpp) | `C++` | `Array`, `Dynamic Programming` |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0169-majority-element.cpp](./0169-majority-element/0169-majority-element.cpp) | `C++` | `Array`, `Boyer–Moore Majority Vote Algorithm`, `Counting`, `Divide and Conquer`, `Hash Table`, `Sorting` |
@@ -79,6 +79,7 @@
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0453-minimum-moves-to-equal-array-elements.cpp](./0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.cpp) | `C++` | `Array`, `Math` |
 | 0462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0462-minimum-moves-to-equal-array-elements-ii.cpp](./0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp) | `C++` | `Array`, `Math`, `Sorting` |
 | 0485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0485-max-consecutive-ones.cpp](./0485-max-consecutive-ones/0485-max-consecutive-ones.cpp) | `C++` | `Array` |
+| 0560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0560-subarray-sum-equals-k](./0560-subarray-sum-equals-k) | `C++` | `Array`, `Hash Table`, `Prefix Sum` |
 | 0724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0724-find-pivot-index.cpp](./0724-find-pivot-index/0724-find-pivot-index.cpp) | `C++` | `Array`, `Prefix Sum` |
 | 0852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0852-peak-index-in-a-mountain-array.cpp](./0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.cpp) | `C++` | `Array`, `Binary Search`, `Ternary Search` |
 | 0901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0901-online-stock-span.cpp](./0901-online-stock-span/0901-online-stock-span.cpp) | `C++` | `Data Stream`, `Design`, `Monotonic Stack`, `Stack` |
@@ -133,6 +134,7 @@
 - [0453 - Minimum Moves to Equal Array Elements](./0453-minimum-moves-to-equal-array-elements)
 - [0462 - Minimum Moves to Equal Array Elements II](./0462-minimum-moves-to-equal-array-elements-ii)
 - [0485 - Max Consecutive Ones](./0485-max-consecutive-ones)
+- [0560 - Subarray Sum Equals K](./0560-subarray-sum-equals-k)
 - [0724 - Find Pivot Index](./0724-find-pivot-index)
 - [0852 - Peak Index in a Mountain Array](./0852-peak-index-in-a-mountain-array)
 - [1207 - Unique Number of Occurrences](./1207-unique-number-of-occurrences)
@@ -209,6 +211,7 @@
 - [0268 - Missing Number](./0268-missing-number)
 - [0349 - Intersection of Two Arrays](./0349-intersection-of-two-arrays)
 - [0442 - Find All Duplicates in an Array](./0442-find-all-duplicates-in-an-array)
+- [0560 - Subarray Sum Equals K](./0560-subarray-sum-equals-k)
 - [1207 - Unique Number of Occurrences](./1207-unique-number-of-occurrences)
 - [2295 - Replace Elements in an Array](./2295-replace-elements-in-an-array)
 - [3483 - Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers)
@@ -246,6 +249,7 @@
 - [0287 - Find the Duplicate Number](./0287-find-the-duplicate-number)
 
 ### 🔹 Prefix Sum
+- [0560 - Subarray Sum Equals K](./0560-subarray-sum-equals-k)
 - [0724 - Find Pivot Index](./0724-find-pivot-index)
 
 ### 🔹 Quicksort

@@ -407,5 +407,14 @@
       "Hash Table",
       "Union-Find"
     ]
+  },
+  "subarray-sum-equals-k": {
+    "title": "Subarray Sum Equals K",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Hash Table",
+      "Prefix Sum"
+    ]
   }
 }
