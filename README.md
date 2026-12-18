@@ -39,9 +39,9 @@
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **22** |
-| **🟡 Medium Solved** | **28** |
+| **🟡 Medium Solved** | **29** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **50** |
+| **📈 Total Solved** | **51** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -51,6 +51,7 @@
 | # | Problem Title | Difficulty | Solution | Language | Topics |
 | :---: | :--- | :---: | :---: | :---: | :--- |
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0001-two-sum.c](./0001-two-sum/0001-two-sum.c) | `C` | `Array`, `Hash Table` |
+| 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0002-add-two-numbers](./0002-add-two-numbers) | `C++` | `Linked List`, `Math`, `Recursion` |
 | 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0003-longest-substring-without-repeating-characters.cpp](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp) | `C++` | `Hash Table`, `Sliding Window`, `String` |
 | 0007 | [Reverse Integer](https://leetcode.com/problems/reverse-integer) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0007-reverse-integer.cpp](./0007-reverse-integer/0007-reverse-integer.cpp) | `C++` | `Math` |
 | 0009 | [Palindrome Number](https://leetcode.com/problems/palindrome-number) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0009-palindrome-number.c](./0009-palindrome-number/0009-palindrome-number.c) | `C` | `Math` |
@@ -58,7 +59,7 @@
 | 0019 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0019-remove-nth-node-from-end-of-list.cpp](./0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.cpp) | `C++` | `Linked List`, `Two Pointers` |
 | 0020 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0020-valid-parentheses.cpp](./0020-valid-parentheses/0020-valid-parentheses.cpp) | `C++` | `Bracket Sequences`, `Stack`, `String` |
 | 0026 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0026-remove-duplicates-from-sorted-array.cpp](./0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.cpp) | `C++` | `Array`, `Two Pointers` |
-| 0033 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0033-search-in-rotated-sorted-array](./0033-search-in-rotated-sorted-array) | `C++` | `Array`, `Binary Search` |
+| 0033 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0033-search-in-rotated-sorted-array.cpp](./0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.cpp) | `C++` | `Array`, `Binary Search` |
 | 0034 | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0034-find-first-and-last-position-of-element-in-sorted-array.cpp](./0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.cpp) | `C++` | `Array`, `Binary Search` |
 | 0053 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0053-maximum-subarray.c](./0053-maximum-subarray/0053-maximum-subarray.c) | `C` | `Array`, `Divide and Conquer`, `Dynamic Programming` |
 | 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0054-spiral-matrix.cpp](./0054-spiral-matrix/0054-spiral-matrix.cpp) | `C++` | `Array`, `Matrix`, `Simulation` |
@@ -220,10 +221,12 @@
 - [3483 - Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers)
 
 ### 🔹 Linked List
+- [0002 - Add Two Numbers](./0002-add-two-numbers)
 - [0019 - Remove Nth Node From End of List](./0019-remove-nth-node-from-end-of-list)
 - [0142 - Linked List Cycle II](./0142-linked-list-cycle-ii)
 
 ### 🔹 Math
+- [0002 - Add Two Numbers](./0002-add-two-numbers)
 - [0007 - Reverse Integer](./0007-reverse-integer)
 - [0009 - Palindrome Number](./0009-palindrome-number)
 - [0069 - Sqrt(x)](./0069-sqrtx)
@@ -259,6 +262,7 @@
 - [0075 - Sort Colors](./0075-sort-colors)
 
 ### 🔹 Recursion
+- [0002 - Add Two Numbers](./0002-add-two-numbers)
 - [3483 - Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers)
 
 ### 🔹 Simulation
