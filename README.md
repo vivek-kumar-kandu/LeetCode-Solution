@@ -39,9 +39,9 @@
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **22** |
-| **🟡 Medium Solved** | **29** |
+| **🟡 Medium Solved** | **30** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **51** |
+| **📈 Total Solved** | **52** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -66,6 +66,7 @@
 | 0069 | [Sqrt(x)](https://leetcode.com/problems/sqrtx) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0069-sqrtx.cpp](./0069-sqrtx/0069-sqrtx.cpp) | `C++` | `Binary Search`, `Math`, `Newton's Method` |
 | 0073 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0073-set-matrix-zeroes.cpp](./0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp) | `C++` | `Array`, `Hash Table`, `Matrix` |
 | 0075 | [Sort Colors](https://leetcode.com/problems/sort-colors) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0075-sort-colors.cpp](./0075-sort-colors/0075-sort-colors.cpp) | `C++` | `Array`, `Bubble Sort`, `Quicksort`, `Sorting`, `Two Pointers` |
+| 0081 | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0081-search-in-rotated-sorted-array-ii](./0081-search-in-rotated-sorted-array-ii) | `C++` | `Array`, `Binary Search` |
 | 0128 | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0128-longest-consecutive-sequence.cpp](./0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.cpp) | `C++` | `Array`, `Hash Table`, `Union-Find` |
 | 0142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0142-linked-list-cycle-ii.cpp](./0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.cpp) | `C++` | `Floyd's Cycle Finding Algorithm`, `Hash Table`, `Linked List`, `Two Pointers` |
 | 0152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0152-maximum-product-subarray.cpp](./0152-maximum-product-subarray/0152-maximum-product-subarray.cpp) | `C++` | `Array`, `Dynamic Programming` |
@@ -124,6 +125,7 @@
 - [0054 - Spiral Matrix](./0054-spiral-matrix)
 - [0073 - Set Matrix Zeroes](./0073-set-matrix-zeroes)
 - [0075 - Sort Colors](./0075-sort-colors)
+- [0081 - Search in Rotated Sorted Array II](./0081-search-in-rotated-sorted-array-ii)
 - [0128 - Longest Consecutive Sequence](./0128-longest-consecutive-sequence)
 - [0152 - Maximum Product Subarray](./0152-maximum-product-subarray)
 - [0169 - Majority Element](./0169-majority-element)
@@ -152,6 +154,7 @@
 - [0033 - Search in Rotated Sorted Array](./0033-search-in-rotated-sorted-array)
 - [0034 - Find First and Last Position of Element in Sorted Array](./0034-find-first-and-last-position-of-element-in-sorted-array)
 - [0069 - Sqrt(x)](./0069-sqrtx)
+- [0081 - Search in Rotated Sorted Array II](./0081-search-in-rotated-sorted-array-ii)
 - [0268 - Missing Number](./0268-missing-number)
 - [0287 - Find the Duplicate Number](./0287-find-the-duplicate-number)
 - [0349 - Intersection of Two Arrays](./0349-intersection-of-two-arrays)

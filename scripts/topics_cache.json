@@ -433,5 +433,13 @@
       "Math",
       "Recursion"
     ]
+  },
+  "search-in-rotated-sorted-array-ii": {
+    "title": "Search in Rotated Sorted Array II",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Binary Search"
+    ]
   }
 }
