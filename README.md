@@ -39,9 +39,9 @@
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **22** |
-| **🟡 Medium Solved** | **31** |
+| **🟡 Medium Solved** | **32** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **53** |
+| **📈 Total Solved** | **54** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -83,6 +83,7 @@
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0453-minimum-moves-to-equal-array-elements.cpp](./0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.cpp) | `C++` | `Array`, `Math` |
 | 0462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0462-minimum-moves-to-equal-array-elements-ii.cpp](./0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp) | `C++` | `Array`, `Math`, `Sorting` |
 | 0485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0485-max-consecutive-ones.cpp](./0485-max-consecutive-ones/0485-max-consecutive-ones.cpp) | `C++` | `Array` |
+| 0540 | [Single Element in a Sorted Array](https://leetcode.com/problems/single-element-in-a-sorted-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0540-single-element-in-a-sorted-array.cpp](./0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.cpp) | `C++` | `Array`, `Binary Search` |
 | 0560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0560-subarray-sum-equals-k.cpp](./0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.cpp) | `C++` | `Array`, `Hash Table`, `Prefix Sum` |
 | 0724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0724-find-pivot-index.cpp](./0724-find-pivot-index/0724-find-pivot-index.cpp) | `C++` | `Array`, `Prefix Sum` |
 | 0852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0852-peak-index-in-a-mountain-array.cpp](./0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.cpp) | `C++` | `Array`, `Binary Search`, `Ternary Search` |
@@ -141,6 +142,7 @@
 - [0453 - Minimum Moves to Equal Array Elements](./0453-minimum-moves-to-equal-array-elements)
 - [0462 - Minimum Moves to Equal Array Elements II](./0462-minimum-moves-to-equal-array-elements-ii)
 - [0485 - Max Consecutive Ones](./0485-max-consecutive-ones)
+- [0540 - Single Element in a Sorted Array](./0540-single-element-in-a-sorted-array)
 - [0560 - Subarray Sum Equals K](./0560-subarray-sum-equals-k)
 - [0724 - Find Pivot Index](./0724-find-pivot-index)
 - [0852 - Peak Index in a Mountain Array](./0852-peak-index-in-a-mountain-array)
@@ -161,6 +163,7 @@
 - [0268 - Missing Number](./0268-missing-number)
 - [0287 - Find the Duplicate Number](./0287-find-the-duplicate-number)
 - [0349 - Intersection of Two Arrays](./0349-intersection-of-two-arrays)
+- [0540 - Single Element in a Sorted Array](./0540-single-element-in-a-sorted-array)
 - [0852 - Peak Index in a Mountain Array](./0852-peak-index-in-a-mountain-array)
 
 ### 🔹 Bit Manipulation

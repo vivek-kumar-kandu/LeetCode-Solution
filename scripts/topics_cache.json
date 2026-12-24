@@ -449,5 +449,13 @@
       "Array",
       "Binary Search"
     ]
+  },
+  "single-element-in-a-sorted-array": {
+    "title": "Single Element in a Sorted Array",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Binary Search"
+    ]
   }
 }
