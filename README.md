@@ -39,9 +39,9 @@
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **22** |
-| **🟡 Medium Solved** | **32** |
+| **🟡 Medium Solved** | **33** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **54** |
+| **📈 Total Solved** | **55** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -89,6 +89,7 @@
 | 0852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0852-peak-index-in-a-mountain-array.cpp](./0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.cpp) | `C++` | `Array`, `Binary Search`, `Ternary Search` |
 | 0901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0901-online-stock-span.cpp](./0901-online-stock-span/0901-online-stock-span.cpp) | `C++` | `Data Stream`, `Design`, `Monotonic Stack`, `Stack` |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [1207-unique-number-of-occurrences.cpp](./1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.cpp) | `C++` | `Array`, `Hash Table` |
+| 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [1283-find-the-smallest-divisor-given-a-threshold](./1283-find-the-smallest-divisor-given-a-threshold) | `C++` | `Array`, `Binary Search` |
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [1614-maximum-nesting-depth-of-the-parentheses.cpp](./1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.cpp) | `C++` | `Bracket Sequences`, `Stack`, `String` |
 | 1927 | [Sum Game](https://leetcode.com/problems/sum-game) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [1927-sum-game.cpp](./1927-sum-game/1927-sum-game.cpp) | `C++` | `Game Theory`, `Greedy`, `Math`, `String` |
 | 2149 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [2149-rearrange-array-elements-by-sign.cpp](./2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.cpp) | `C++` | `Array`, `Simulation`, `Two Pointers` |
@@ -147,6 +148,7 @@
 - [0724 - Find Pivot Index](./0724-find-pivot-index)
 - [0852 - Peak Index in a Mountain Array](./0852-peak-index-in-a-mountain-array)
 - [1207 - Unique Number of Occurrences](./1207-unique-number-of-occurrences)
+- [1283 - Find the Smallest Divisor Given a Threshold](./1283-find-the-smallest-divisor-given-a-threshold)
 - [2149 - Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign)
 - [2295 - Replace Elements in an Array](./2295-replace-elements-in-an-array)
 - [3483 - Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers)
@@ -165,6 +167,7 @@
 - [0349 - Intersection of Two Arrays](./0349-intersection-of-two-arrays)
 - [0540 - Single Element in a Sorted Array](./0540-single-element-in-a-sorted-array)
 - [0852 - Peak Index in a Mountain Array](./0852-peak-index-in-a-mountain-array)
+- [1283 - Find the Smallest Divisor Given a Threshold](./1283-find-the-smallest-divisor-given-a-threshold)
 
 ### 🔹 Bit Manipulation
 - [0268 - Missing Number](./0268-missing-number)

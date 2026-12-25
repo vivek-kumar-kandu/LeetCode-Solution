@@ -457,5 +457,13 @@
       "Array",
       "Binary Search"
     ]
+  },
+  "find-the-smallest-divisor-given-a-threshold": {
+    "title": "Find the Smallest Divisor Given a Threshold",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Binary Search"
+    ]
   }
 }
