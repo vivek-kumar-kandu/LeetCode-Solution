@@ -22,11 +22,12 @@ public:
         // }
         // return -1;
 
-        int ans = -1, n = nums.size();
+        int ans = -1;
+        // int n = nums.size();
         int maxi = *max_element(nums.begin(), nums.end());
         int low = 1, high = maxi;
-        if (n > threshold)
-            return -1;
+        // if (n > threshold)
+        //     return -1;
         while (low <= high) {
             int mid = (low + (high - low) / 2);
             if (sumByDivisor(nums, mid) <= threshold) {
