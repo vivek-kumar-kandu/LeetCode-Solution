@@ -465,5 +465,13 @@
       "Array",
       "Binary Search"
     ]
+  },
+  "koko-eating-bananas": {
+    "title": "Koko Eating Bananas",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Binary Search"
+    ]
   }
 }

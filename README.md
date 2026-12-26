@@ -39,9 +39,9 @@
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **22** |
-| **🟡 Medium Solved** | **33** |
+| **🟡 Medium Solved** | **34** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **55** |
+| **📈 Total Solved** | **56** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -87,6 +87,7 @@
 | 0560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0560-subarray-sum-equals-k.cpp](./0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.cpp) | `C++` | `Array`, `Hash Table`, `Prefix Sum` |
 | 0724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0724-find-pivot-index.cpp](./0724-find-pivot-index/0724-find-pivot-index.cpp) | `C++` | `Array`, `Prefix Sum` |
 | 0852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0852-peak-index-in-a-mountain-array.cpp](./0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.cpp) | `C++` | `Array`, `Binary Search`, `Ternary Search` |
+| 0875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0875-koko-eating-bananas](./0875-koko-eating-bananas) | `C++` | `Array`, `Binary Search` |
 | 0901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0901-online-stock-span.cpp](./0901-online-stock-span/0901-online-stock-span.cpp) | `C++` | `Data Stream`, `Design`, `Monotonic Stack`, `Stack` |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [1207-unique-number-of-occurrences.cpp](./1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.cpp) | `C++` | `Array`, `Hash Table` |
 | 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [1283-find-the-smallest-divisor-given-a-threshold.cpp](./1283-find-the-smallest-divisor-given-a-threshold/1283-find-the-smallest-divisor-given-a-threshold.cpp) | `C++` | `Array`, `Binary Search` |
@@ -147,6 +148,7 @@
 - [0560 - Subarray Sum Equals K](./0560-subarray-sum-equals-k)
 - [0724 - Find Pivot Index](./0724-find-pivot-index)
 - [0852 - Peak Index in a Mountain Array](./0852-peak-index-in-a-mountain-array)
+- [0875 - Koko Eating Bananas](./0875-koko-eating-bananas)
 - [1207 - Unique Number of Occurrences](./1207-unique-number-of-occurrences)
 - [1283 - Find the Smallest Divisor Given a Threshold](./1283-find-the-smallest-divisor-given-a-threshold)
 - [2149 - Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign)
@@ -167,6 +169,7 @@
 - [0349 - Intersection of Two Arrays](./0349-intersection-of-two-arrays)
 - [0540 - Single Element in a Sorted Array](./0540-single-element-in-a-sorted-array)
 - [0852 - Peak Index in a Mountain Array](./0852-peak-index-in-a-mountain-array)
+- [0875 - Koko Eating Bananas](./0875-koko-eating-bananas)
 - [1283 - Find the Smallest Divisor Given a Threshold](./1283-find-the-smallest-divisor-given-a-threshold)
 
 ### 🔹 Bit Manipulation
