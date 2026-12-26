@@ -473,5 +473,13 @@
       "Array",
       "Binary Search"
     ]
+  },
+  "bulb-switcher": {
+    "title": "Bulb Switcher",
+    "difficulty": "Medium",
+    "topics": [
+      "Math",
+      "Brainteaser"
+    ]
   }
 }

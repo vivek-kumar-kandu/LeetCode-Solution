@@ -39,9 +39,9 @@
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **22** |
-| **🟡 Medium Solved** | **34** |
+| **🟡 Medium Solved** | **35** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **56** |
+| **📈 Total Solved** | **57** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -77,6 +77,7 @@
 | 0268 | [Missing Number](https://leetcode.com/problems/missing-number) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0268-missing-number.cpp](./0268-missing-number/0268-missing-number.cpp) | `C++` | `Array`, `Binary Search`, `Bit Manipulation`, `Hash Table`, `Math`, `Sorting` |
 | 0283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0283-move-zeroes.cpp](./0283-move-zeroes/0283-move-zeroes.cpp) | `C++` | `Array`, `Two Pointers` |
 | 0287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0287-find-the-duplicate-number.cpp](./0287-find-the-duplicate-number/0287-find-the-duplicate-number.cpp) | `C++` | `Array`, `Binary Search`, `Bit Manipulation`, `Floyd's Cycle Finding Algorithm`, `Pigeonhole Principle`, `Two Pointers` |
+| 0319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0319-bulb-switcher](./0319-bulb-switcher) | `C++` | `Brainteaser`, `Math` |
 | 0344 | [Reverse String](https://leetcode.com/problems/reverse-string) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0344-reverse-string.cpp](./0344-reverse-string/0344-reverse-string.cpp) | `C++` | `String`, `Two Pointers` |
 | 0349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0349-intersection-of-two-arrays.cpp](./0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp) | `C++` | `Array`, `Binary Search`, `Hash Table`, `Sorting`, `Two Pointers` |
 | 0442 | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0442-find-all-duplicates-in-an-array.cpp](./0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.cpp) | `C++` | `Array`, `Hash Table`, `Sorting` |
@@ -87,7 +88,7 @@
 | 0560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0560-subarray-sum-equals-k.cpp](./0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.cpp) | `C++` | `Array`, `Hash Table`, `Prefix Sum` |
 | 0724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0724-find-pivot-index.cpp](./0724-find-pivot-index/0724-find-pivot-index.cpp) | `C++` | `Array`, `Prefix Sum` |
 | 0852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0852-peak-index-in-a-mountain-array.cpp](./0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.cpp) | `C++` | `Array`, `Binary Search`, `Ternary Search` |
-| 0875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0875-koko-eating-bananas](./0875-koko-eating-bananas) | `C++` | `Array`, `Binary Search` |
+| 0875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0875-koko-eating-bananas.cpp](./0875-koko-eating-bananas/0875-koko-eating-bananas.cpp) | `C++` | `Array`, `Binary Search` |
 | 0901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0901-online-stock-span.cpp](./0901-online-stock-span/0901-online-stock-span.cpp) | `C++` | `Data Stream`, `Design`, `Monotonic Stack`, `Stack` |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [1207-unique-number-of-occurrences.cpp](./1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.cpp) | `C++` | `Array`, `Hash Table` |
 | 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [1283-find-the-smallest-divisor-given-a-threshold.cpp](./1283-find-the-smallest-divisor-given-a-threshold/1283-find-the-smallest-divisor-given-a-threshold.cpp) | `C++` | `Array`, `Binary Search` |
@@ -184,6 +185,9 @@
 - [0020 - Valid Parentheses](./0020-valid-parentheses)
 - [1614 - Maximum Nesting Depth of the Parentheses](./1614-maximum-nesting-depth-of-the-parentheses)
 
+### 🔹 Brainteaser
+- [0319 - Bulb Switcher](./0319-bulb-switcher)
+
 ### 🔹 Bubble Sort
 - [0075 - Sort Colors](./0075-sort-colors)
 
@@ -247,6 +251,7 @@
 - [0069 - Sqrt(x)](./0069-sqrtx)
 - [0189 - Rotate Array](./0189-rotate-array)
 - [0268 - Missing Number](./0268-missing-number)
+- [0319 - Bulb Switcher](./0319-bulb-switcher)
 - [0453 - Minimum Moves to Equal Array Elements](./0453-minimum-moves-to-equal-array-elements)
 - [0462 - Minimum Moves to Equal Array Elements II](./0462-minimum-moves-to-equal-array-elements-ii)
 - [1927 - Sum Game](./1927-sum-game)
