@@ -39,9 +39,9 @@
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **22** |
-| **🟡 Medium Solved** | **36** |
+| **🟡 Medium Solved** | **37** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **58** |
+| **📈 Total Solved** | **59** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -90,6 +90,7 @@
 | 0852 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0852-peak-index-in-a-mountain-array.cpp](./0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.cpp) | `C++` | `Array`, `Binary Search`, `Ternary Search` |
 | 0875 | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0875-koko-eating-bananas.cpp](./0875-koko-eating-bananas/0875-koko-eating-bananas.cpp) | `C++` | `Array`, `Binary Search` |
 | 0901 | [Online Stock Span](https://leetcode.com/problems/online-stock-span) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0901-online-stock-span.cpp](./0901-online-stock-span/0901-online-stock-span.cpp) | `C++` | `Data Stream`, `Design`, `Monotonic Stack`, `Stack` |
+| 1011 | [Capacity To Ship Packages Within D Days](https://leetcode.com/problems/capacity-to-ship-packages-within-d-days) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [1011-capacity-to-ship-packages-within-d-days](./1011-capacity-to-ship-packages-within-d-days) | `C++` | `Array`, `Binary Search` |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [1207-unique-number-of-occurrences.cpp](./1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.cpp) | `C++` | `Array`, `Hash Table` |
 | 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [1283-find-the-smallest-divisor-given-a-threshold.cpp](./1283-find-the-smallest-divisor-given-a-threshold/1283-find-the-smallest-divisor-given-a-threshold.cpp) | `C++` | `Array`, `Binary Search` |
 | 1482 | [Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [1482-minimum-number-of-days-to-make-m-bouquets.cpp](./1482-minimum-number-of-days-to-make-m-bouquets/1482-minimum-number-of-days-to-make-m-bouquets.cpp) | `C++` | `Array`, `Binary Search` |
@@ -151,6 +152,7 @@
 - [0724 - Find Pivot Index](./0724-find-pivot-index)
 - [0852 - Peak Index in a Mountain Array](./0852-peak-index-in-a-mountain-array)
 - [0875 - Koko Eating Bananas](./0875-koko-eating-bananas)
+- [1011 - Capacity To Ship Packages Within D Days](./1011-capacity-to-ship-packages-within-d-days)
 - [1207 - Unique Number of Occurrences](./1207-unique-number-of-occurrences)
 - [1283 - Find the Smallest Divisor Given a Threshold](./1283-find-the-smallest-divisor-given-a-threshold)
 - [1482 - Minimum Number of Days to Make m Bouquets](./1482-minimum-number-of-days-to-make-m-bouquets)
@@ -173,6 +175,7 @@
 - [0540 - Single Element in a Sorted Array](./0540-single-element-in-a-sorted-array)
 - [0852 - Peak Index in a Mountain Array](./0852-peak-index-in-a-mountain-array)
 - [0875 - Koko Eating Bananas](./0875-koko-eating-bananas)
+- [1011 - Capacity To Ship Packages Within D Days](./1011-capacity-to-ship-packages-within-d-days)
 - [1283 - Find the Smallest Divisor Given a Threshold](./1283-find-the-smallest-divisor-given-a-threshold)
 - [1482 - Minimum Number of Days to Make m Bouquets](./1482-minimum-number-of-days-to-make-m-bouquets)
 

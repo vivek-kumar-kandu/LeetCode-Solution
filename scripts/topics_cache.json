@@ -489,5 +489,13 @@
       "Array",
       "Binary Search"
     ]
+  },
+  "capacity-to-ship-packages-within-d-days": {
+    "title": "Capacity To Ship Packages Within D Days",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Binary Search"
+    ]
   }
 }
