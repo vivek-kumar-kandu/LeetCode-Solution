@@ -505,5 +505,16 @@
       "Array",
       "Binary Search"
     ]
+  },
+  "split-array-largest-sum": {
+    "title": "Split Array Largest Sum",
+    "difficulty": "Hard",
+    "topics": [
+      "Array",
+      "Binary Search",
+      "Dynamic Programming",
+      "Greedy",
+      "Prefix Sum"
+    ]
   }
 }

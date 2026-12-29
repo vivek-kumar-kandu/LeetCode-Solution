@@ -40,8 +40,8 @@
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **23** |
 | **🟡 Medium Solved** | **37** |
-| **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **60** |
+| **🔴 Hard Solved** | **1** |
+| **📈 Total Solved** | **61** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -80,6 +80,7 @@
 | 0319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0319-bulb-switcher.cpp](./0319-bulb-switcher/0319-bulb-switcher.cpp) | `C++` | `Brainteaser`, `Math` |
 | 0344 | [Reverse String](https://leetcode.com/problems/reverse-string) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0344-reverse-string.cpp](./0344-reverse-string/0344-reverse-string.cpp) | `C++` | `String`, `Two Pointers` |
 | 0349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0349-intersection-of-two-arrays.cpp](./0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.cpp) | `C++` | `Array`, `Binary Search`, `Hash Table`, `Sorting`, `Two Pointers` |
+| 0410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum) | <img src="https://img.shields.io/badge/Hard-ef4444?style=flat-square&logoColor=white" alt="Hard"/> | [0410-split-array-largest-sum](./0410-split-array-largest-sum) | `C++` | `Array`, `Binary Search`, `Dynamic Programming`, `Greedy`, `Prefix Sum` |
 | 0442 | [Find All Duplicates in an Array](https://leetcode.com/problems/find-all-duplicates-in-an-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0442-find-all-duplicates-in-an-array.cpp](./0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.cpp) | `C++` | `Array`, `Hash Table`, `Sorting` |
 | 0453 | [Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0453-minimum-moves-to-equal-array-elements.cpp](./0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.cpp) | `C++` | `Array`, `Math` |
 | 0462 | [Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0462-minimum-moves-to-equal-array-elements-ii.cpp](./0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.cpp) | `C++` | `Array`, `Math`, `Sorting` |
@@ -144,6 +145,7 @@
 - [0283 - Move Zeroes](./0283-move-zeroes)
 - [0287 - Find the Duplicate Number](./0287-find-the-duplicate-number)
 - [0349 - Intersection of Two Arrays](./0349-intersection-of-two-arrays)
+- [0410 - Split Array Largest Sum](./0410-split-array-largest-sum)
 - [0442 - Find All Duplicates in an Array](./0442-find-all-duplicates-in-an-array)
 - [0453 - Minimum Moves to Equal Array Elements](./0453-minimum-moves-to-equal-array-elements)
 - [0462 - Minimum Moves to Equal Array Elements II](./0462-minimum-moves-to-equal-array-elements-ii)
@@ -174,6 +176,7 @@
 - [0268 - Missing Number](./0268-missing-number)
 - [0287 - Find the Duplicate Number](./0287-find-the-duplicate-number)
 - [0349 - Intersection of Two Arrays](./0349-intersection-of-two-arrays)
+- [0410 - Split Array Largest Sum](./0410-split-array-largest-sum)
 - [0540 - Single Element in a Sorted Array](./0540-single-element-in-a-sorted-array)
 - [0852 - Peak Index in a Mountain Array](./0852-peak-index-in-a-mountain-array)
 - [0875 - Koko Eating Bananas](./0875-koko-eating-bananas)
@@ -217,6 +220,7 @@
 ### 🔹 Dynamic Programming
 - [0053 - Maximum Subarray](./0053-maximum-subarray)
 - [0152 - Maximum Product Subarray](./0152-maximum-product-subarray)
+- [0410 - Split Array Largest Sum](./0410-split-array-largest-sum)
 
 ### 🔹 Enumeration
 - [3483 - Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers)
@@ -229,6 +233,7 @@
 - [1927 - Sum Game](./1927-sum-game)
 
 ### 🔹 Greedy
+- [0410 - Split Array Largest Sum](./0410-split-array-largest-sum)
 - [1927 - Sum Game](./1927-sum-game)
 - [3723 - Maximize Sum of Squares of Digits](./3723-maximize-sum-of-squares-of-digits)
 
@@ -284,6 +289,7 @@
 - [0287 - Find the Duplicate Number](./0287-find-the-duplicate-number)
 
 ### 🔹 Prefix Sum
+- [0410 - Split Array Largest Sum](./0410-split-array-largest-sum)
 - [0560 - Subarray Sum Equals K](./0560-subarray-sum-equals-k)
 - [0724 - Find Pivot Index](./0724-find-pivot-index)
 
