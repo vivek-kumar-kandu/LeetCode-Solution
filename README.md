@@ -38,10 +38,10 @@
 | Metric | Details |
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
-| **🟢 Easy Solved** | **22** |
+| **🟢 Easy Solved** | **23** |
 | **🟡 Medium Solved** | **37** |
 | **🔴 Hard Solved** | **0** |
-| **📈 Total Solved** | **59** |
+| **📈 Total Solved** | **60** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -94,6 +94,7 @@
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [1207-unique-number-of-occurrences.cpp](./1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.cpp) | `C++` | `Array`, `Hash Table` |
 | 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [1283-find-the-smallest-divisor-given-a-threshold.cpp](./1283-find-the-smallest-divisor-given-a-threshold/1283-find-the-smallest-divisor-given-a-threshold.cpp) | `C++` | `Array`, `Binary Search` |
 | 1482 | [Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [1482-minimum-number-of-days-to-make-m-bouquets.cpp](./1482-minimum-number-of-days-to-make-m-bouquets/1482-minimum-number-of-days-to-make-m-bouquets.cpp) | `C++` | `Array`, `Binary Search` |
+| 1539 | [Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [1539-kth-missing-positive-number.cpp](./1539-kth-missing-positive-number/1539-kth-missing-positive-number.cpp) | `C++` | `Array`, `Binary Search` |
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [1614-maximum-nesting-depth-of-the-parentheses.cpp](./1614-maximum-nesting-depth-of-the-parentheses/1614-maximum-nesting-depth-of-the-parentheses.cpp) | `C++` | `Bracket Sequences`, `Stack`, `String` |
 | 1927 | [Sum Game](https://leetcode.com/problems/sum-game) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [1927-sum-game.cpp](./1927-sum-game/1927-sum-game.cpp) | `C++` | `Game Theory`, `Greedy`, `Math`, `String` |
 | 2149 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [2149-rearrange-array-elements-by-sign.cpp](./2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.cpp) | `C++` | `Array`, `Simulation`, `Two Pointers` |
@@ -156,6 +157,7 @@
 - [1207 - Unique Number of Occurrences](./1207-unique-number-of-occurrences)
 - [1283 - Find the Smallest Divisor Given a Threshold](./1283-find-the-smallest-divisor-given-a-threshold)
 - [1482 - Minimum Number of Days to Make m Bouquets](./1482-minimum-number-of-days-to-make-m-bouquets)
+- [1539 - Kth Missing Positive Number](./1539-kth-missing-positive-number)
 - [2149 - Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign)
 - [2295 - Replace Elements in an Array](./2295-replace-elements-in-an-array)
 - [3483 - Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers)
@@ -178,6 +180,7 @@
 - [1011 - Capacity To Ship Packages Within D Days](./1011-capacity-to-ship-packages-within-d-days)
 - [1283 - Find the Smallest Divisor Given a Threshold](./1283-find-the-smallest-divisor-given-a-threshold)
 - [1482 - Minimum Number of Days to Make m Bouquets](./1482-minimum-number-of-days-to-make-m-bouquets)
+- [1539 - Kth Missing Positive Number](./1539-kth-missing-positive-number)
 
 ### 🔹 Bit Manipulation
 - [0268 - Missing Number](./0268-missing-number)

@@ -497,5 +497,13 @@
       "Array",
       "Binary Search"
     ]
+  },
+  "kth-missing-positive-number": {
+    "title": "Kth Missing Positive Number",
+    "difficulty": "Easy",
+    "topics": [
+      "Array",
+      "Binary Search"
+    ]
   }
 }
