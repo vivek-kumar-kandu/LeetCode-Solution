@@ -38,10 +38,10 @@
 | Metric | Details |
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
-| **🟢 Easy Solved** | **24** |
+| **🟢 Easy Solved** | **25** |
 | **🟡 Medium Solved** | **37** |
 | **🔴 Hard Solved** | **1** |
-| **📈 Total Solved** | **62** |
+| **📈 Total Solved** | **63** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -105,6 +105,7 @@
 | 3622 | [Check Divisibility by Digit Sum and Product](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [3622-check-divisibility-by-digit-sum-and-product.cpp](./3622-check-divisibility-by-digit-sum-and-product/3622-check-divisibility-by-digit-sum-and-product.cpp) | `C++` | `Math` |
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [3723-maximize-sum-of-squares-of-digits.cpp](./3723-maximize-sum-of-squares-of-digits/3723-maximize-sum-of-squares-of-digits.cpp) | `C++` | `Greedy`, `Math` |
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [3736-minimum-moves-to-equal-array-elements-iii.cpp](./3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.cpp) | `C++` | `Array`, `Math` |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [3842-toggle-light-bulbs](./3842-toggle-light-bulbs) | `C++` | `Array`, `Hash Table`, `Simulation`, `Sorting` |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [3875-construct-uniform-parity-array-i.cpp](./3875-construct-uniform-parity-array-i/3875-construct-uniform-parity-array-i.cpp) | `C++` | `Array`, `Math` |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [3894-traffic-signal-color.cpp](./3894-traffic-signal-color/3894-traffic-signal-color.cpp) | `C++` | `Math`, `Simulation`, `String` |
 | 3963 | [Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [3963-create-grid-with-exactly-one-path.cpp](./3963-create-grid-with-exactly-one-path/3963-create-grid-with-exactly-one-path.cpp) | `C++` | `Algorithms` |
@@ -166,6 +167,7 @@
 - [3483 - Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers)
 - [3550 - Smallest Index With Digit Sum Equal to Index](./3550-smallest-index-with-digit-sum-equal-to-index)
 - [3736 - Minimum Moves to Equal Array Elements III](./3736-minimum-moves-to-equal-array-elements-iii)
+- [3842 - Toggle Light Bulbs](./3842-toggle-light-bulbs)
 - [3875 - Construct Uniform Parity Array I](./3875-construct-uniform-parity-array-i)
 
 ### 🔹 Binary Search
@@ -253,6 +255,7 @@
 - [1207 - Unique Number of Occurrences](./1207-unique-number-of-occurrences)
 - [2295 - Replace Elements in an Array](./2295-replace-elements-in-an-array)
 - [3483 - Unique 3-Digit Even Numbers](./3483-unique-3-digit-even-numbers)
+- [3842 - Toggle Light Bulbs](./3842-toggle-light-bulbs)
 
 ### 🔹 Linked List
 - [0002 - Add Two Numbers](./0002-add-two-numbers)
@@ -306,6 +309,7 @@
 - [0054 - Spiral Matrix](./0054-spiral-matrix)
 - [2149 - Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign)
 - [2295 - Replace Elements in an Array](./2295-replace-elements-in-an-array)
+- [3842 - Toggle Light Bulbs](./3842-toggle-light-bulbs)
 - [3894 - Traffic Signal Color](./3894-traffic-signal-color)
 
 ### 🔹 Sliding Window
@@ -320,6 +324,7 @@
 - [0349 - Intersection of Two Arrays](./0349-intersection-of-two-arrays)
 - [0442 - Find All Duplicates in an Array](./0442-find-all-duplicates-in-an-array)
 - [0462 - Minimum Moves to Equal Array Elements II](./0462-minimum-moves-to-equal-array-elements-ii)
+- [3842 - Toggle Light Bulbs](./3842-toggle-light-bulbs)
 
 ### 🔹 Stack
 - [0020 - Valid Parentheses](./0020-valid-parentheses)
