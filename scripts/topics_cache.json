@@ -516,5 +516,14 @@
       "Greedy",
       "Prefix Sum"
     ]
+  },
+  "traffic-signal-color": {
+    "title": "Traffic Signal Color",
+    "difficulty": "Easy",
+    "topics": [
+      "Math",
+      "String",
+      "Simulation"
+    ]
   }
 }

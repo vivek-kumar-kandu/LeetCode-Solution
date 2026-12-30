@@ -38,10 +38,10 @@
 | Metric | Details |
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
-| **🟢 Easy Solved** | **23** |
+| **🟢 Easy Solved** | **24** |
 | **🟡 Medium Solved** | **37** |
 | **🔴 Hard Solved** | **1** |
-| **📈 Total Solved** | **61** |
+| **📈 Total Solved** | **62** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -106,6 +106,7 @@
 | 3723 | [Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [3723-maximize-sum-of-squares-of-digits.cpp](./3723-maximize-sum-of-squares-of-digits/3723-maximize-sum-of-squares-of-digits.cpp) | `C++` | `Greedy`, `Math` |
 | 3736 | [Minimum Moves to Equal Array Elements III](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [3736-minimum-moves-to-equal-array-elements-iii.cpp](./3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.cpp) | `C++` | `Array`, `Math` |
 | 3875 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [3875-construct-uniform-parity-array-i.cpp](./3875-construct-uniform-parity-array-i/3875-construct-uniform-parity-array-i.cpp) | `C++` | `Array`, `Math` |
+| 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [3894-traffic-signal-color.cpp](./3894-traffic-signal-color/3894-traffic-signal-color.cpp) | `C++` | `Math`, `Simulation`, `String` |
 | 3963 | [Create Grid With Exactly One Path](https://leetcode.com/problems/create-grid-with-exactly-one-path) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [3963-create-grid-with-exactly-one-path.cpp](./3963-create-grid-with-exactly-one-path/3963-create-grid-with-exactly-one-path.cpp) | `C++` | `Algorithms` |
 | 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [4092-binary-digit-score.cpp](./4092-binary-digit-score/4092-binary-digit-score.cpp) | `C++` | `Algorithms` |
 | 4093 | [Maximize Sum After At Most K Digit Rearrangements](https://leetcode.com/problems/maximize-sum-after-at-most-k-digit-rearrangements) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [4093-maximize-sum-after-at-most-k-digit-rearrangements.cpp](./4093-maximize-sum-after-at-most-k-digit-rearrangements/4093-maximize-sum-after-at-most-k-digit-rearrangements.cpp) | `C++` | `Algorithms` |
@@ -274,6 +275,7 @@
 - [3723 - Maximize Sum of Squares of Digits](./3723-maximize-sum-of-squares-of-digits)
 - [3736 - Minimum Moves to Equal Array Elements III](./3736-minimum-moves-to-equal-array-elements-iii)
 - [3875 - Construct Uniform Parity Array I](./3875-construct-uniform-parity-array-i)
+- [3894 - Traffic Signal Color](./3894-traffic-signal-color)
 
 ### 🔹 Matrix
 - [0054 - Spiral Matrix](./0054-spiral-matrix)
@@ -304,6 +306,7 @@
 - [0054 - Spiral Matrix](./0054-spiral-matrix)
 - [2149 - Rearrange Array Elements by Sign](./2149-rearrange-array-elements-by-sign)
 - [2295 - Replace Elements in an Array](./2295-replace-elements-in-an-array)
+- [3894 - Traffic Signal Color](./3894-traffic-signal-color)
 
 ### 🔹 Sliding Window
 - [0003 - Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters)
@@ -329,6 +332,7 @@
 - [0344 - Reverse String](./0344-reverse-string)
 - [1614 - Maximum Nesting Depth of the Parentheses](./1614-maximum-nesting-depth-of-the-parentheses)
 - [1927 - Sum Game](./1927-sum-game)
+- [3894 - Traffic Signal Color](./3894-traffic-signal-color)
 
 ### 🔹 Ternary Search
 - [0852 - Peak Index in a Mountain Array](./0852-peak-index-in-a-mountain-array)
