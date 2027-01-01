@@ -39,9 +39,9 @@
 | :--- | :--- |
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **25** |
-| **🟡 Medium Solved** | **37** |
+| **🟡 Medium Solved** | **38** |
 | **🔴 Hard Solved** | **1** |
-| **📈 Total Solved** | **63** |
+| **📈 Total Solved** | **64** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -71,6 +71,7 @@
 | 0142 | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0142-linked-list-cycle-ii.cpp](./0142-linked-list-cycle-ii/0142-linked-list-cycle-ii.cpp) | `C++` | `Floyd's Cycle Finding Algorithm`, `Hash Table`, `Linked List`, `Two Pointers` |
 | 0152 | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0152-maximum-product-subarray.cpp](./0152-maximum-product-subarray/0152-maximum-product-subarray.cpp) | `C++` | `Array`, `Dynamic Programming` |
 | 0153 | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0153-find-minimum-in-rotated-sorted-array.cpp](./0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.cpp) | `C++` | `Array`, `Binary Search` |
+| 0162 | [Find Peak Element](https://leetcode.com/problems/find-peak-element) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0162-find-peak-element.cpp](./0162-find-peak-element/0162-find-peak-element.cpp) | `C++` | `Array`, `Binary Search` |
 | 0169 | [Majority Element](https://leetcode.com/problems/majority-element) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0169-majority-element.cpp](./0169-majority-element/0169-majority-element.cpp) | `C++` | `Array`, `Boyer–Moore Majority Vote Algorithm`, `Counting`, `Divide and Conquer`, `Hash Table`, `Sorting` |
 | 0189 | [Rotate Array](https://leetcode.com/problems/rotate-array/description/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0189-rotate-array.cpp](./0189-rotate-array/0189-rotate-array.cpp) | `C++` | `Array`, `Math`, `Two Pointers` |
 | 0229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0229-majority-element-ii.cpp](./0229-majority-element-ii/0229-majority-element-ii.cpp) | `C++` | `Array`, `Boyer–Moore Majority Vote Algorithm`, `Counting`, `Hash Table`, `Sorting` |
@@ -140,6 +141,7 @@
 - [0128 - Longest Consecutive Sequence](./0128-longest-consecutive-sequence)
 - [0152 - Maximum Product Subarray](./0152-maximum-product-subarray)
 - [0153 - Find Minimum in Rotated Sorted Array](./0153-find-minimum-in-rotated-sorted-array)
+- [0162 - Find Peak Element](./0162-find-peak-element)
 - [0169 - Majority Element](./0169-majority-element)
 - [0189 - Rotate Array](./0189-rotate-array)
 - [0229 - Majority Element II](./0229-majority-element-ii)
@@ -176,6 +178,7 @@
 - [0069 - Sqrt(x)](./0069-sqrtx)
 - [0081 - Search in Rotated Sorted Array II](./0081-search-in-rotated-sorted-array-ii)
 - [0153 - Find Minimum in Rotated Sorted Array](./0153-find-minimum-in-rotated-sorted-array)
+- [0162 - Find Peak Element](./0162-find-peak-element)
 - [0268 - Missing Number](./0268-missing-number)
 - [0287 - Find the Duplicate Number](./0287-find-the-duplicate-number)
 - [0349 - Intersection of Two Arrays](./0349-intersection-of-two-arrays)

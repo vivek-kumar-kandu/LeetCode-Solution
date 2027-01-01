@@ -535,5 +535,13 @@
       "Sorting",
       "Simulation"
     ]
+  },
+  "find-peak-element": {
+    "title": "Find Peak Element",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Binary Search"
+    ]
   }
 }
