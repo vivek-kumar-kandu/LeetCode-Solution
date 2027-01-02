@@ -40,8 +40,8 @@
 | **Primary Language** | `C++ (Modern C++20)` / `C` |
 | **🟢 Easy Solved** | **25** |
 | **🟡 Medium Solved** | **38** |
-| **🔴 Hard Solved** | **1** |
-| **📈 Total Solved** | **64** |
+| **🔴 Hard Solved** | **2** |
+| **📈 Total Solved** | **65** |
 | **🔄 Auto-sync** | Powered by [LeetHub v3](https://github.com/arunbhardwaj/LeetHub-3.0) & GitHub Actions |
 
 ---
@@ -53,6 +53,7 @@
 | 0001 | [Two Sum](https://leetcode.com/problems/two-sum) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0001-two-sum.c](./0001-two-sum/0001-two-sum.c) | `C` | `Array`, `Hash Table` |
 | 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0002-add-two-numbers.cpp](./0002-add-two-numbers/0002-add-two-numbers.cpp) | `C++` | `Linked List`, `Math`, `Recursion` |
 | 0003 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0003-longest-substring-without-repeating-characters.cpp](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.cpp) | `C++` | `Hash Table`, `Sliding Window`, `String` |
+| 0004 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays) | <img src="https://img.shields.io/badge/Hard-ef4444?style=flat-square&logoColor=white" alt="Hard"/> | [0004-median-of-two-sorted-arrays](./0004-median-of-two-sorted-arrays) | `C++` | `Array`, `Binary Search`, `Divide and Conquer` |
 | 0007 | [Reverse Integer](https://leetcode.com/problems/reverse-integer) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0007-reverse-integer.cpp](./0007-reverse-integer/0007-reverse-integer.cpp) | `C++` | `Math` |
 | 0009 | [Palindrome Number](https://leetcode.com/problems/palindrome-number) | <img src="https://img.shields.io/badge/Easy-22c55e?style=flat-square&logoColor=white" alt="Easy"/> | [0009-palindrome-number.c](./0009-palindrome-number/0009-palindrome-number.c) | `C` | `Math` |
 | 0015 | [3Sum](https://leetcode.com/problems/3sum/) | <img src="https://img.shields.io/badge/Medium-f59e0b?style=flat-square&logoColor=white" alt="Medium"/> | [0015-3sum.cpp](./0015-3sum/0015-3sum.cpp) | `C++` | `Array`, `Sorting`, `Two Pointers` |
@@ -129,6 +130,7 @@
 
 ### 🔹 Array
 - [0001 - Two Sum](./0001-two-sum)
+- [0004 - Median of Two Sorted Arrays](./0004-median-of-two-sorted-arrays)
 - [0015 - 3Sum](./0015-3sum)
 - [0026 - Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array)
 - [0033 - Search in Rotated Sorted Array](./0033-search-in-rotated-sorted-array)
@@ -173,6 +175,7 @@
 - [3875 - Construct Uniform Parity Array I](./3875-construct-uniform-parity-array-i)
 
 ### 🔹 Binary Search
+- [0004 - Median of Two Sorted Arrays](./0004-median-of-two-sorted-arrays)
 - [0033 - Search in Rotated Sorted Array](./0033-search-in-rotated-sorted-array)
 - [0034 - Find First and Last Position of Element in Sorted Array](./0034-find-first-and-last-position-of-element-in-sorted-array)
 - [0069 - Sqrt(x)](./0069-sqrtx)
@@ -220,6 +223,7 @@
 - [0901 - Online Stock Span](./0901-online-stock-span)
 
 ### 🔹 Divide and Conquer
+- [0004 - Median of Two Sorted Arrays](./0004-median-of-two-sorted-arrays)
 - [0053 - Maximum Subarray](./0053-maximum-subarray)
 - [0169 - Majority Element](./0169-majority-element)
 
